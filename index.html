@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SVG Drawing Pad</title>
+    <script src="script.js" defer></script>
+    <style>
+        body {
+            background: #2d2d2d;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 56px;
+        }
+
+        svg {
+            background: rgb(233, 233, 233);
+            cursor: crosshair;
+            border-radius: 12px;
+            box-shadow: 0px 0px 12px 7px rgb(187, 186, 186);
+        }
+
+        button {
+            margin-top: 34px;
+            padding: 8px 16px;
+            font-weight: bold;
+            font-size: 15px;
+            cursor: pointer;
+            border-radius: 7px;
+        }
+    </style>
+</head>
+
+<body>    
+    <svg id="drawingArea" width="1000" height="500"></svg>
+    
+    <button id="clearBtn" title="Click here to clear the canvas">🗑️ Clear</button>
+</body>
+
+</html>
